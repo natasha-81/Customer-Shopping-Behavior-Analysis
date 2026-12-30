@@ -87,7 +87,7 @@ The project includes an interactive Power BI dashboard to analyze customer shopp
 
 ### Dashboard Preview
 
-![Customer Shopping Behavior Dashboard](customer_behavior_dashboard.png)
+![Customer Shopping Behavior Dashboard](./Customer%20Shopping%20Behavior%20Dashboard.png)
 
 **Dashboard Features:**
 - Total customers and average purchase amount.
